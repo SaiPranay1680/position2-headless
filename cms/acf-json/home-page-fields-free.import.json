@@ -1,0 +1,443 @@
+[
+  {
+    "key": "group_home_page_fields_free",
+    "title": "Home Page Fields",
+    "fields": [
+      { "key": "field_home_tab_banner", "label": "Banner", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_banner_heading",
+        "label": "Banner Heading",
+        "name": "banner_heading",
+        "type": "text",
+        "required": 1,
+        "show_in_graphql": 1,
+        "graphql_field_name": "bannerHeading"
+      },
+      {
+        "key": "field_home_banner_description",
+        "label": "Banner Description",
+        "name": "banner_description",
+        "type": "textarea",
+        "rows": 4,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bannerDescription"
+      },
+      {
+        "key": "field_home_desktop_banner_image",
+        "label": "Desktop Banner Image",
+        "name": "desktop_banner_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "desktopBannerImage"
+      },
+      {
+        "key": "field_home_mobile_banner_image",
+        "label": "Mobile Banner Image",
+        "name": "mobile_banner_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "mobileBannerImage"
+      },
+      {
+        "key": "field_home_primary_cta_button",
+        "label": "Primary CTA Button",
+        "name": "primary_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "primaryCtaButton"
+      },
+      {
+        "key": "field_home_secondary_cta_button",
+        "label": "Secondary CTA Button",
+        "name": "secondary_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "secondaryCtaButton"
+      },
+
+      { "key": "field_home_tab_problem", "label": "Problem Section", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_problem_heading",
+        "label": "Problem Heading",
+        "name": "problem_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "problemHeading"
+      },
+      {
+        "key": "field_home_problem_description",
+        "label": "Problem Description",
+        "name": "problem_description",
+        "type": "textarea",
+        "rows": 4,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "problemDescription"
+      },
+
+      { "key": "field_home_tab_changes", "label": "What Changes", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_changes_heading",
+        "label": "Section Heading",
+        "name": "changes_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "changesHeading"
+      },
+      {
+        "key": "field_home_changes_description",
+        "label": "Section Description",
+        "name": "changes_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "changesDescription"
+      },
+      {
+        "key": "field_home_change_card_1",
+        "label": "Change Card 1",
+        "name": "change_card_1",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "changeCard1",
+        "sub_fields": [
+          { "key": "field_home_change_card_1_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_change_card_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_change_card_1_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_home_change_card_2",
+        "label": "Change Card 2",
+        "name": "change_card_2",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "changeCard2",
+        "sub_fields": [
+          { "key": "field_home_change_card_2_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_change_card_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_change_card_2_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_home_change_card_3",
+        "label": "Change Card 3",
+        "name": "change_card_3",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "changeCard3",
+        "sub_fields": [
+          { "key": "field_home_change_card_3_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_change_card_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_change_card_3_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+
+      { "key": "field_home_tab_system", "label": "System Layers", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_system_heading",
+        "label": "System Heading",
+        "name": "system_heading",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "systemHeading"
+      },
+      {
+        "key": "field_home_system_subheading",
+        "label": "System Subheading",
+        "name": "system_subheading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "systemSubheading"
+      },
+      {
+        "key": "field_home_system_layer_1",
+        "label": "System Layer 1",
+        "name": "system_layer_1",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "systemLayer1",
+        "sub_fields": [
+          { "key": "field_home_system_layer_1_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "01", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_home_system_layer_1_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_system_layer_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 4, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_system_layer_1_footnote", "label": "Footnote", "name": "footnote", "type": "text", "show_in_graphql": 1, "graphql_field_name": "footnote" },
+          { "key": "field_home_system_layer_1_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+      {
+        "key": "field_home_system_layer_2",
+        "label": "System Layer 2",
+        "name": "system_layer_2",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "systemLayer2",
+        "sub_fields": [
+          { "key": "field_home_system_layer_2_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "02", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_home_system_layer_2_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_system_layer_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 4, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_system_layer_2_footnote", "label": "Footnote", "name": "footnote", "type": "text", "show_in_graphql": 1, "graphql_field_name": "footnote" },
+          { "key": "field_home_system_layer_2_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+      {
+        "key": "field_home_system_layer_3",
+        "label": "System Layer 3",
+        "name": "system_layer_3",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "systemLayer3",
+        "sub_fields": [
+          { "key": "field_home_system_layer_3_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "03", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_home_system_layer_3_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_system_layer_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 4, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_system_layer_3_footnote", "label": "Footnote", "name": "footnote", "type": "text", "show_in_graphql": 1, "graphql_field_name": "footnote" },
+          { "key": "field_home_system_layer_3_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+
+      { "key": "field_home_tab_compounding", "label": "Compounding Advantage", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_compounding_heading",
+        "label": "Heading",
+        "name": "compounding_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "compoundingHeading"
+      },
+      {
+        "key": "field_home_compounding_description",
+        "label": "Description",
+        "name": "compounding_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "compoundingDescription"
+      },
+      {
+        "key": "field_home_compounding_cta",
+        "label": "CTA Button",
+        "name": "compounding_cta",
+        "type": "link",
+        "return_format": "array",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "compoundingCta"
+      },
+      {
+        "key": "field_home_compounding_image",
+        "label": "Image",
+        "name": "compounding_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "compoundingImage"
+      },
+
+      { "key": "field_home_tab_industries", "label": "Industry Expertise", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_industries_heading",
+        "label": "Section Heading",
+        "name": "industries_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "industriesHeading"
+      },
+      {
+        "key": "field_home_industries_description",
+        "label": "Section Description",
+        "name": "industries_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "industriesDescription"
+      },
+      {
+        "key": "field_home_industry_card_1",
+        "label": "Industry Card 1",
+        "name": "industry_card_1",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "industryCard1",
+        "sub_fields": [
+          { "key": "field_home_industry_card_1_label", "label": "Eyebrow Label", "name": "label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "label" },
+          { "key": "field_home_industry_card_1_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_industry_card_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_industry_card_1_impact_label", "label": "Impact Label", "name": "impact_label", "type": "text", "default_value": "Client impact", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "impactLabel" },
+          { "key": "field_home_industry_card_1_impact_text", "label": "Impact Text", "name": "impact_text", "type": "textarea", "rows": 2, "new_lines": "br", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "impactText" },
+          { "key": "field_home_industry_card_1_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_industry_card_1_link", "label": "Card Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+      {
+        "key": "field_home_industry_card_2",
+        "label": "Industry Card 2",
+        "name": "industry_card_2",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "industryCard2",
+        "sub_fields": [
+          { "key": "field_home_industry_card_2_label", "label": "Eyebrow Label", "name": "label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "label" },
+          { "key": "field_home_industry_card_2_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_industry_card_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_industry_card_2_impact_label", "label": "Impact Label", "name": "impact_label", "type": "text", "default_value": "Client impact", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "impactLabel" },
+          { "key": "field_home_industry_card_2_impact_text", "label": "Impact Text", "name": "impact_text", "type": "textarea", "rows": 2, "new_lines": "br", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "impactText" },
+          { "key": "field_home_industry_card_2_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_industry_card_2_link", "label": "Card Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+      {
+        "key": "field_home_industry_card_3",
+        "label": "Industry Card 3",
+        "name": "industry_card_3",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "industryCard3",
+        "sub_fields": [
+          { "key": "field_home_industry_card_3_label", "label": "Eyebrow Label", "name": "label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "label" },
+          { "key": "field_home_industry_card_3_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_industry_card_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_home_industry_card_3_impact_label", "label": "Impact Label", "name": "impact_label", "type": "text", "default_value": "Client impact", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "impactLabel" },
+          { "key": "field_home_industry_card_3_impact_text", "label": "Impact Text", "name": "impact_text", "type": "textarea", "rows": 2, "new_lines": "br", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "impactText" },
+          { "key": "field_home_industry_card_3_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_industry_card_3_link", "label": "Card Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+
+      { "key": "field_home_tab_insights", "label": "Insights & Trends", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_insights_heading",
+        "label": "Section Heading",
+        "name": "insights_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "insightsHeading"
+      },
+      {
+        "key": "field_home_insight_card_1",
+        "label": "Insight Card 1",
+        "name": "insight_card_1",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "insightCard1",
+        "sub_fields": [
+          { "key": "field_home_insight_card_1_type", "label": "Type Label", "name": "type_label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "typeLabel" },
+          { "key": "field_home_insight_card_1_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_insight_card_1_meta", "label": "Meta Text", "name": "meta_text", "type": "text", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "metaText" },
+          { "key": "field_home_insight_card_1_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_insight_card_1_link", "label": "Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+      {
+        "key": "field_home_insight_card_2",
+        "label": "Insight Card 2",
+        "name": "insight_card_2",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "insightCard2",
+        "sub_fields": [
+          { "key": "field_home_insight_card_2_type", "label": "Type Label", "name": "type_label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "typeLabel" },
+          { "key": "field_home_insight_card_2_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_insight_card_2_meta", "label": "Meta Text", "name": "meta_text", "type": "text", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "metaText" },
+          { "key": "field_home_insight_card_2_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_insight_card_2_link", "label": "Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+      {
+        "key": "field_home_insight_card_3",
+        "label": "Insight Card 3",
+        "name": "insight_card_3",
+        "type": "group",
+        "layout": "block",
+        "show_in_graphql": 1,
+        "graphql_field_name": "insightCard3",
+        "sub_fields": [
+          { "key": "field_home_insight_card_3_type", "label": "Type Label", "name": "type_label", "type": "text", "wrapper": { "width": "30" }, "show_in_graphql": 1, "graphql_field_name": "typeLabel" },
+          { "key": "field_home_insight_card_3_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "70" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_home_insight_card_3_meta", "label": "Meta Text", "name": "meta_text", "type": "text", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "metaText" },
+          { "key": "field_home_insight_card_3_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "image" },
+          { "key": "field_home_insight_card_3_link", "label": "Link", "name": "link", "type": "link", "return_format": "array", "wrapper": { "width": "50" }, "show_in_graphql": 1, "graphql_field_name": "link" }
+        ]
+      },
+
+      { "key": "field_home_tab_bottom_cta", "label": "Bottom CTA", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_home_bottom_cta_heading",
+        "label": "Heading",
+        "name": "bottom_cta_heading",
+        "type": "text",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaHeading"
+      },
+      {
+        "key": "field_home_bottom_cta_description",
+        "label": "Description",
+        "name": "bottom_cta_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaDescription"
+      },
+      {
+        "key": "field_home_bottom_cta_button",
+        "label": "CTA Button",
+        "name": "bottom_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaButton"
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_type",
+          "operator": "==",
+          "value": "front_page"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "description": "ACF Free compatible homepage fields. Uses Group fields instead of Repeaters. GraphQL: homePageFields",
+    "show_in_graphql": 1,
+    "graphql_field_name": "homePageFields",
+    "map_graphql_types_from_location_rules": 0,
+    "graphql_types": ["Page"]
+  }
+]
