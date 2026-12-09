@@ -354,13 +354,13 @@ function hasContent(
   return Boolean(value?.title?.trim());
 }
 
-export function getChangeCards(fields: HomePageFields) {
+export function getChangeCards(fields: HomePageFields | undefined) {
   return [fields?.changeCard1, fields?.changeCard2, fields?.changeCard3].filter(
     hasContent,
   ) as NonNullable<ChangeCard>[];
 }
 
-export function getSystemLayers(fields: HomePageFields) {
+export function getSystemLayers(fields: HomePageFields | undefined) {
   return [
     fields?.systemLayer1,
     fields?.systemLayer2,
@@ -368,7 +368,7 @@ export function getSystemLayers(fields: HomePageFields) {
   ].filter(hasContent) as NonNullable<SystemLayer>[];
 }
 
-export function getIndustryCards(fields: HomePageFields) {
+export function getIndustryCards(fields: HomePageFields | undefined) {
   return [
     fields?.industryCard1,
     fields?.industryCard2,
@@ -376,7 +376,7 @@ export function getIndustryCards(fields: HomePageFields) {
   ].filter(hasContent) as NonNullable<IndustryCard>[];
 }
 
-export function getInsightCards(fields: HomePageFields) {
+export function getInsightCards(fields: HomePageFields | undefined) {
   return [
     fields?.insightCard1,
     fields?.insightCard2,
