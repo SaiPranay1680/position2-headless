@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { CmsImage } from "@/components/CmsImage";
 import { CmsLink } from "@/components/CmsLink";
 import { CmsText } from "@/components/CmsText";
 import {
@@ -36,9 +36,9 @@ export default async function Home() {
       {/* Banner */}
       <section className="relative overflow-hidden">
         {(desktopImage || mobileImage) && (
-          <div className="absolute inset-0 -z-10">
+          <div className="absolute inset-0 z-0">
             {desktopImage && (
-              <Image
+              <CmsImage
                 src={desktopImage}
                 alt={bannerAlt}
                 fill
@@ -48,7 +48,7 @@ export default async function Home() {
               />
             )}
             {(mobileImage || desktopImage) && (
-              <Image
+              <CmsImage
                 src={mobileImage || desktopImage!}
                 alt={bannerAlt}
                 fill
@@ -61,7 +61,7 @@ export default async function Home() {
           </div>
         )}
 
-        <div className="mx-auto flex min-h-[70vh] w-full max-w-5xl flex-col justify-center gap-6 px-6 py-20">
+        <div className="relative z-10 mx-auto flex min-h-[70vh] w-full max-w-5xl flex-col justify-center gap-6 px-6 py-20">
           <CmsText
             as="h1"
             value={fields?.bannerHeading ?? page?.title ?? "Home"}
@@ -143,7 +143,7 @@ export default async function Home() {
                       className="flex flex-col gap-3"
                     >
                       {icon && (
-                        <Image
+                        <CmsImage
                           src={icon}
                           alt={getImageAlt(card.icon, card.title || "")}
                           width={48}
@@ -215,7 +215,7 @@ export default async function Home() {
                         className="text-sm font-medium text-white/90"
                       />
                       {image && (
-                        <Image
+                        <CmsImage
                           src={image}
                           alt={getImageAlt(layer.image, layer.title || "")}
                           width={640}
@@ -254,7 +254,7 @@ export default async function Home() {
               />
             </div>
             {compoundingImage && (
-              <Image
+              <CmsImage
                 src={compoundingImage}
                 alt={getImageAlt(
                   fields?.compoundingImage ?? null,
@@ -294,7 +294,7 @@ export default async function Home() {
                   const content = (
                     <>
                       {image && (
-                        <Image
+                        <CmsImage
                           src={image}
                           alt={getImageAlt(card.image, card.title || "")}
                           width={640}
@@ -381,7 +381,7 @@ export default async function Home() {
                   const body = (
                     <>
                       {image && (
-                        <Image
+                        <CmsImage
                           src={image}
                           alt={getImageAlt(card.image, card.title || "")}
                           width={640}

@@ -12,7 +12,12 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "dev-position2-headless.pantheonsite.io",
-        pathname: "/**",
+        pathname: "/wp-content/**",
+      },
+      {
+        protocol: "https",
+        hostname: "**.pantheonsite.io",
+        pathname: "/wp-content/**",
       },
     ],
   },
