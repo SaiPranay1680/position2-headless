@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
+import { CmsImage } from "@/components/CmsImage";
 import { CmsText } from "@/components/CmsText";
 import {
   getAiTechPage,
@@ -52,7 +52,7 @@ export default async function AiTechPage({ params }: PageProps) {
     <main className="min-h-screen bg-white text-zinc-950">
       <section className="relative overflow-hidden bg-zinc-950 text-white">
         {heroImage && (
-          <Image
+          <CmsImage
             src={heroImage}
             alt={getImageAlt(fields?.aiTechHeroImage ?? null, fields?.aiTechHeroHeading || page.title)}
             fill
@@ -101,7 +101,7 @@ export default async function AiTechPage({ params }: PageProps) {
                   return (
                     <article key={`${item.title}-${index}`} className="rounded-2xl border border-zinc-200 p-6">
                       {icon && (
-                        <Image
+                        <CmsImage
                           src={icon}
                           alt={getImageAlt(item.icon, item.title || "")}
                           width={64}
@@ -135,7 +135,7 @@ export default async function AiTechPage({ params }: PageProps) {
                   return (
                     <article key={`${leader.name}-${index}`} className="flex min-h-40 flex-col items-center justify-center rounded-2xl bg-white p-8 text-center">
                       {logo && (
-                        <Image
+                        <CmsImage
                           src={logo}
                           alt={getImageAlt(leader.logo, leader.name || "Industry leader")}
                           width={220}
@@ -219,7 +219,7 @@ export default async function AiTechPage({ params }: PageProps) {
               )}
             </div>
             {partnerImage && (
-              <Image
+              <CmsImage
                 src={partnerImage}
                 alt={getImageAlt(fields?.aiTechPartnerImage ?? null, fields?.aiTechPartnerHeading || "Partner")}
                 width={900}
