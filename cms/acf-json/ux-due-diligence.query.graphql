@@ -1,0 +1,171 @@
+# Run in WP GraphiQL after importing fields and filling the page.
+# Page URI: /ux-due-diligence/
+
+query UxDueDiligencePage {
+  page(id: "/ux-due-diligence/", idType: URI) {
+    title
+    uri
+    uxDueDiligenceFields {
+      bannerHeading
+      bannerDescription
+      desktopBannerImage {
+        node {
+          sourceUrl
+          altText
+          mediaItemUrl
+        }
+      }
+      mobileBannerImage {
+        node {
+          sourceUrl
+          altText
+          mediaItemUrl
+        }
+      }
+      primaryCtaButton {
+        url
+        title
+        target
+      }
+      secondaryCtaButton {
+        url
+        title
+        target
+      }
+      whyHeading
+      whyDescription
+      whyImage {
+        node {
+          sourceUrl
+          altText
+          mediaItemUrl
+        }
+      }
+      getHeading
+      getCard1 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      getCard2 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      getCard3 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      getCard4 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      valueHeading
+      valueDescription
+      valueCard1 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      valueCard2 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      valueCard3 {
+        title
+        description
+        icon {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      processHeading
+      processStep1 {
+        numberLabel
+        title
+        description
+        image {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      processStep2 {
+        numberLabel
+        title
+        description
+        image {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      processStep3 {
+        numberLabel
+        title
+        description
+        image {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      processStep4 {
+        numberLabel
+        title
+        description
+        image {
+          node {
+            sourceUrl
+            altText
+          }
+        }
+      }
+      bottomCtaHeading
+      bottomCtaDescription
+      bottomCtaButton {
+        url
+        title
+        target
+      }
+    }
+  }
+}

@@ -1,0 +1,369 @@
+[
+  {
+    "key": "group_ux_due_diligence_fields_free",
+    "title": "UX Due Diligence Page Fields",
+    "fields": [
+      { "key": "field_uxdd_tab_banner", "label": "Banner", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_banner_heading",
+        "label": "Banner Heading",
+        "name": "banner_heading",
+        "type": "text",
+        "required": 1,
+        "instructions": "Example: Reduce Acquisition Risk with UX/UI Intelligence That Converts",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bannerHeading"
+      },
+      {
+        "key": "field_uxdd_banner_description",
+        "label": "Banner Description",
+        "name": "banner_description",
+        "type": "textarea",
+        "rows": 4,
+        "new_lines": "br",
+        "instructions": "Example: Empower investment strategies and accelerate value creation...",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bannerDescription"
+      },
+      {
+        "key": "field_uxdd_desktop_banner_image",
+        "label": "Desktop Banner Image",
+        "name": "desktop_banner_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "desktopBannerImage"
+      },
+      {
+        "key": "field_uxdd_mobile_banner_image",
+        "label": "Mobile Banner Image",
+        "name": "mobile_banner_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "mobileBannerImage"
+      },
+      {
+        "key": "field_uxdd_primary_cta",
+        "label": "Primary CTA Button",
+        "name": "primary_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "instructions": "Example: Talk to an expert",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "primaryCtaButton"
+      },
+      {
+        "key": "field_uxdd_secondary_cta",
+        "label": "Secondary CTA Button",
+        "name": "secondary_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "secondaryCtaButton"
+      },
+
+      { "key": "field_uxdd_tab_why", "label": "Why UX/UI Matters", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_why_heading",
+        "label": "Section Heading",
+        "name": "why_heading",
+        "type": "text",
+        "instructions": "Example: Why UX/UI Matters for You",
+        "show_in_graphql": 1,
+        "graphql_field_name": "whyHeading"
+      },
+      {
+        "key": "field_uxdd_why_description",
+        "label": "Section Description",
+        "name": "why_description",
+        "type": "textarea",
+        "rows": 5,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "whyDescription"
+      },
+      {
+        "key": "field_uxdd_why_image",
+        "label": "Section Image",
+        "name": "why_image",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "show_in_graphql": 1,
+        "graphql_field_name": "whyImage"
+      },
+
+      { "key": "field_uxdd_tab_get", "label": "What You'll Get", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_get_heading",
+        "label": "Section Heading",
+        "name": "get_heading",
+        "type": "text",
+        "instructions": "Example: What You'll Get",
+        "show_in_graphql": 1,
+        "graphql_field_name": "getHeading"
+      },
+      {
+        "key": "field_uxdd_get_card_1",
+        "label": "Get Card 1",
+        "name": "get_card_1",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: UX Health Score",
+        "show_in_graphql": 1,
+        "graphql_field_name": "getCard1",
+        "sub_fields": [
+          { "key": "field_uxdd_get_card_1_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_get_card_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_get_card_1_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_uxdd_get_card_2",
+        "label": "Get Card 2",
+        "name": "get_card_2",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Predictive Behavior Analysis",
+        "show_in_graphql": 1,
+        "graphql_field_name": "getCard2",
+        "sub_fields": [
+          { "key": "field_uxdd_get_card_2_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_get_card_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_get_card_2_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_uxdd_get_card_3",
+        "label": "Get Card 3",
+        "name": "get_card_3",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Cross-Channel Insights",
+        "show_in_graphql": 1,
+        "graphql_field_name": "getCard3",
+        "sub_fields": [
+          { "key": "field_uxdd_get_card_3_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_get_card_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_get_card_3_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_uxdd_get_card_4",
+        "label": "Get Card 4",
+        "name": "get_card_4",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: AI-based Automated Reporting",
+        "show_in_graphql": 1,
+        "graphql_field_name": "getCard4",
+        "sub_fields": [
+          { "key": "field_uxdd_get_card_4_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_get_card_4_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_get_card_4_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+
+      { "key": "field_uxdd_tab_value", "label": "How This Drives Value", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_value_heading",
+        "label": "Section Heading",
+        "name": "value_heading",
+        "type": "text",
+        "instructions": "Example: How This Drives Value",
+        "show_in_graphql": 1,
+        "graphql_field_name": "valueHeading"
+      },
+      {
+        "key": "field_uxdd_value_description",
+        "label": "Section Description",
+        "name": "value_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "instructions": "Example: Adapting Data → Insights → Action for investment outcomes",
+        "show_in_graphql": 1,
+        "graphql_field_name": "valueDescription"
+      },
+      {
+        "key": "field_uxdd_value_card_1",
+        "label": "Value Card 1",
+        "name": "value_card_1",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Detect Low-Hanging Fruit",
+        "show_in_graphql": 1,
+        "graphql_field_name": "valueCard1",
+        "sub_fields": [
+          { "key": "field_uxdd_value_card_1_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_value_card_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_value_card_1_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_uxdd_value_card_2",
+        "label": "Value Card 2",
+        "name": "value_card_2",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Prioritize Investment Areas",
+        "show_in_graphql": 1,
+        "graphql_field_name": "valueCard2",
+        "sub_fields": [
+          { "key": "field_uxdd_value_card_2_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_value_card_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_value_card_2_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+      {
+        "key": "field_uxdd_value_card_3",
+        "label": "Value Card 3",
+        "name": "value_card_3",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Standardize UX Across Portfolio",
+        "show_in_graphql": 1,
+        "graphql_field_name": "valueCard3",
+        "sub_fields": [
+          { "key": "field_uxdd_value_card_3_title", "label": "Title", "name": "title", "type": "text", "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_value_card_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_value_card_3_icon", "label": "Icon", "name": "icon", "type": "image", "return_format": "array", "preview_size": "thumbnail", "show_in_graphql": 1, "graphql_field_name": "icon" }
+        ]
+      },
+
+      { "key": "field_uxdd_tab_process", "label": "4-Phase Audit Process", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_process_heading",
+        "label": "Section Heading",
+        "name": "process_heading",
+        "type": "text",
+        "instructions": "Example: Our 4-Phase Audit Process",
+        "show_in_graphql": 1,
+        "graphql_field_name": "processHeading"
+      },
+      {
+        "key": "field_uxdd_process_step_1",
+        "label": "Process Step 1",
+        "name": "process_step_1",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Discovery & Benchmarking",
+        "show_in_graphql": 1,
+        "graphql_field_name": "processStep1",
+        "sub_fields": [
+          { "key": "field_uxdd_process_step_1_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "01", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_uxdd_process_step_1_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_process_step_1_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_process_step_1_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+      {
+        "key": "field_uxdd_process_step_2",
+        "label": "Process Step 2",
+        "name": "process_step_2",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Audit & UX Analysis",
+        "show_in_graphql": 1,
+        "graphql_field_name": "processStep2",
+        "sub_fields": [
+          { "key": "field_uxdd_process_step_2_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "02", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_uxdd_process_step_2_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_process_step_2_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_process_step_2_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+      {
+        "key": "field_uxdd_process_step_3",
+        "label": "Process Step 3",
+        "name": "process_step_3",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Reporting & Insights",
+        "show_in_graphql": 1,
+        "graphql_field_name": "processStep3",
+        "sub_fields": [
+          { "key": "field_uxdd_process_step_3_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "03", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_uxdd_process_step_3_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_process_step_3_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_process_step_3_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+      {
+        "key": "field_uxdd_process_step_4",
+        "label": "Process Step 4",
+        "name": "process_step_4",
+        "type": "group",
+        "layout": "block",
+        "instructions": "Example: Roadmap & Execution Planning",
+        "show_in_graphql": 1,
+        "graphql_field_name": "processStep4",
+        "sub_fields": [
+          { "key": "field_uxdd_process_step_4_number", "label": "Number Label", "name": "number_label", "type": "text", "placeholder": "04", "wrapper": { "width": "20" }, "show_in_graphql": 1, "graphql_field_name": "numberLabel" },
+          { "key": "field_uxdd_process_step_4_title", "label": "Title", "name": "title", "type": "text", "wrapper": { "width": "40" }, "show_in_graphql": 1, "graphql_field_name": "title" },
+          { "key": "field_uxdd_process_step_4_description", "label": "Description", "name": "description", "type": "textarea", "rows": 3, "new_lines": "br", "show_in_graphql": 1, "graphql_field_name": "description" },
+          { "key": "field_uxdd_process_step_4_image", "label": "Image", "name": "image", "type": "image", "return_format": "array", "preview_size": "medium", "show_in_graphql": 1, "graphql_field_name": "image" }
+        ]
+      },
+
+      { "key": "field_uxdd_tab_bottom", "label": "Bottom CTA", "name": "", "type": "tab", "placement": "top" },
+      {
+        "key": "field_uxdd_bottom_heading",
+        "label": "Heading",
+        "name": "bottom_cta_heading",
+        "type": "text",
+        "instructions": "Example: Ready to Optimize Your Investment Outcomes? Talk to a UX/UI Investment Strategist Today",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaHeading"
+      },
+      {
+        "key": "field_uxdd_bottom_description",
+        "label": "Description",
+        "name": "bottom_cta_description",
+        "type": "textarea",
+        "rows": 3,
+        "new_lines": "br",
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaDescription"
+      },
+      {
+        "key": "field_uxdd_bottom_button",
+        "label": "CTA Button",
+        "name": "bottom_cta_button",
+        "type": "link",
+        "return_format": "array",
+        "instructions": "Example: Talk to an expert",
+        "wrapper": { "width": "50" },
+        "show_in_graphql": 1,
+        "graphql_field_name": "bottomCtaButton"
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page",
+          "operator": "==",
+          "value": "ux-due-diligence"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "description": "ACF Free fields for /ux-due-diligence based on staging.position2.com. GraphQL: uxDueDiligenceFields",
+    "show_in_graphql": 1,
+    "graphql_field_name": "uxDueDiligenceFields",
+    "map_graphql_types_from_location_rules": 0,
+    "graphql_types": ["Page"]
+  }
+]
