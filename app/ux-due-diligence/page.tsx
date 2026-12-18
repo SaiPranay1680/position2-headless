@@ -41,7 +41,6 @@ export default async function UxDueDiligencePage() {
     fields?.whyDescription,
     UXDD_TEMPLATE.whyDescription,
   );
-
   const getHeading = pickText(fields?.getHeading, UXDD_TEMPLATE.getHeading);
   const valueHeading = pickText(
     fields?.valueHeading,
@@ -78,12 +77,12 @@ export default async function UxDueDiligencePage() {
   const getCards = getGetCards(fields);
   const valueCards = getValueCards(fields);
   const processSteps = getProcessSteps(fields);
+  const hasHeroMedia = Boolean(desktopImage || mobileImage);
 
   return (
-    <main className="min-h-screen bg-white text-zinc-950">
-      {/* Banner */}
-      <section className="relative overflow-hidden bg-zinc-950 text-white">
-        {(desktopImage || mobileImage) && (
+    <main className="min-h-screen text-ink">
+      <section className="relative overflow-hidden">
+        {hasHeroMedia ? (
           <div className="absolute inset-0 z-0">
             {desktopImage && (
               <CmsImage
@@ -105,81 +104,79 @@ export default async function UxDueDiligencePage() {
                 sizes="100vw"
               />
             )}
-            <div className="absolute inset-0 bg-black/45" />
+            <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/55 to-[rgba(15,143,127,0.35)]" />
           </div>
+        ) : (
+          <div className="absolute inset-0 z-0 hero-mesh" />
         )}
 
-        <div className="relative z-10 mx-auto flex min-h-[70vh] w-full max-w-5xl flex-col justify-center gap-6 px-6 py-20">
+        <div className="site-shell relative z-10 flex min-h-[78vh] flex-col justify-center gap-7 py-24 text-white">
+          <p className="eyebrow reveal text-white/75 before:bg-accent">
+            UX Due Diligence
+          </p>
           <CmsText
             as="h1"
             value={bannerHeading}
-            className="max-w-3xl text-4xl font-semibold tracking-tight md:text-5xl"
+            className="reveal reveal-delay-1 max-w-4xl font-display text-5xl font-semibold leading-[1.05] md:text-6xl"
           />
           <CmsText
             value={bannerDescription}
-            className="max-w-2xl text-lg leading-8 text-white/85"
+            className="reveal reveal-delay-2 max-w-2xl text-lg leading-8 text-white/80"
           />
-          <div className="flex flex-wrap gap-3">
-            <CmsLink
-              link={primaryCta}
-              className="inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-medium text-zinc-950"
-            />
+          <div className="reveal reveal-delay-3 flex flex-wrap gap-3">
+            <CmsLink link={primaryCta} className="btn-light" />
             {secondaryCta && (
-              <CmsLink
-                link={secondaryCta}
-                className="inline-flex items-center justify-center rounded-full border border-white/40 px-5 py-3 text-sm font-medium text-white"
-              />
+              <CmsLink link={secondaryCta} className="btn-ghost-light" />
             )}
           </div>
         </div>
       </section>
 
-      {/* Why UX/UI Matters */}
-      <section className="border-t border-zinc-100">
-        <div className="mx-auto grid w-full max-w-5xl gap-10 px-6 py-20 md:grid-cols-2 md:items-center">
-          <div className="flex flex-col gap-4">
+      <section className="section-pad border-t border-[var(--line)]">
+        <div className="site-shell grid items-center gap-10 md:grid-cols-2">
+          <div>
+            <p className="eyebrow">Why it matters</p>
             <CmsText
               as="h2"
               value={whyHeading}
-              className="text-3xl font-semibold tracking-tight"
+              className="mt-3 font-display text-3xl font-semibold md:text-4xl"
             />
             <CmsText
               value={whyDescription}
-              className="text-lg leading-8 text-zinc-600"
+              className="mt-4 text-lg leading-8 text-muted"
             />
           </div>
           {whyImage ? (
-            <CmsImage
-              src={whyImage}
-              alt={getImageAlt(fields?.whyImage ?? null, whyHeading)}
-              width={900}
-              height={700}
-              className="h-auto w-full rounded-xl object-cover"
-            />
+            <div className="media-frame">
+              <CmsImage
+                src={whyImage}
+                alt={getImageAlt(fields?.whyImage ?? null, whyHeading)}
+                width={900}
+                height={700}
+                className="h-auto w-full object-cover"
+              />
+            </div>
           ) : (
-            <div className="flex min-h-64 items-center justify-center rounded-xl bg-zinc-100 text-sm text-zinc-500">
+            <div className="flex min-h-64 items-center justify-center rounded-[1.5rem] border border-dashed border-[var(--line)] bg-paper-deep text-sm text-muted">
               Add Why section image in CMS
             </div>
           )}
         </div>
       </section>
 
-      {/* What You'll Get */}
-      <section className="border-t border-zinc-100 bg-zinc-50">
-        <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-6 py-20">
+      <section className="section-pad border-t border-[var(--line)] bg-paper-deep/55">
+        <div className="site-shell">
+          <p className="eyebrow">Deliverables</p>
           <CmsText
             as="h2"
             value={getHeading}
-            className="text-3xl font-semibold tracking-tight"
+            className="mt-3 font-display text-3xl font-semibold md:text-4xl"
           />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {getCards.map((card, index) => {
               const icon = getImageUrl(card.icon);
               return (
-                <article
-                  key={`${card.title}-${index}`}
-                  className="flex flex-col gap-3 rounded-xl bg-white p-5"
-                >
+                <article key={`${card.title}-${index}`} className="panel-card">
                   {icon ? (
                     <CmsImage
                       src={icon}
@@ -189,18 +186,18 @@ export default async function UxDueDiligencePage() {
                       className="h-12 w-12 object-contain"
                     />
                   ) : (
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-zinc-100 text-xs font-semibold text-zinc-500">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent-soft text-sm font-bold text-accent-deep">
                       {String(index + 1).padStart(2, "0")}
                     </div>
                   )}
                   <CmsText
                     as="h3"
                     value={card.title}
-                    className="text-xl font-semibold"
+                    className="mt-5 font-display text-xl font-semibold"
                   />
                   <CmsText
                     value={card.description}
-                    className="text-base leading-7 text-zinc-600"
+                    className="mt-3 text-base leading-7 text-muted"
                   />
                 </article>
               );
@@ -209,28 +206,25 @@ export default async function UxDueDiligencePage() {
         </div>
       </section>
 
-      {/* How This Drives Value */}
-      <section className="border-t border-zinc-100">
-        <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-6 py-20">
-          <div className="flex max-w-3xl flex-col gap-4">
+      <section className="section-pad border-t border-[var(--line)]">
+        <div className="site-shell">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Investment outcomes</p>
             <CmsText
               as="h2"
               value={valueHeading}
-              className="text-3xl font-semibold tracking-tight"
+              className="mt-3 font-display text-3xl font-semibold md:text-4xl"
             />
             <CmsText
               value={valueDescription}
-              className="text-lg leading-8 text-zinc-600"
+              className="mt-4 text-lg leading-8 text-muted"
             />
           </div>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
             {valueCards.map((card, index) => {
               const icon = getImageUrl(card.icon);
               return (
-                <article
-                  key={`${card.title}-${index}`}
-                  className="flex flex-col gap-3"
-                >
+                <article key={`${card.title}-${index}`} className="panel-card">
                   {icon ? (
                     <CmsImage
                       src={icon}
@@ -240,18 +234,18 @@ export default async function UxDueDiligencePage() {
                       className="h-12 w-12 object-contain"
                     />
                   ) : (
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-zinc-100 text-xs font-semibold text-zinc-500">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent-soft text-sm font-bold text-accent-deep">
                       {String(index + 1).padStart(2, "0")}
                     </div>
                   )}
                   <CmsText
                     as="h3"
                     value={card.title}
-                    className="text-xl font-semibold"
+                    className="mt-5 font-display text-xl font-semibold"
                   />
                   <CmsText
                     value={card.description}
-                    className="text-base leading-7 text-zinc-600"
+                    className="mt-3 text-base leading-7 text-muted"
                   />
                 </article>
               );
@@ -260,42 +254,44 @@ export default async function UxDueDiligencePage() {
         </div>
       </section>
 
-      {/* 4-Phase Audit Process */}
-      <section className="border-t border-zinc-100 bg-zinc-950 text-white">
-        <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-6 py-20">
+      <section className="section-pad border-t border-[var(--line)] hero-mesh text-white">
+        <div className="site-shell">
+          <p className="eyebrow text-white/70 before:bg-accent">Process</p>
           <CmsText
             as="h2"
             value={processHeading}
-            className="text-3xl font-semibold tracking-tight"
+            className="mt-3 font-display text-3xl font-semibold md:text-4xl"
           />
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {processSteps.map((step, index) => {
               const image = getImageUrl(step.image);
               return (
                 <article
                   key={`${step.title}-${index}`}
-                  className="flex flex-col gap-3"
+                  className="panel-card-dark"
                 >
-                  <p className="text-sm tracking-[0.2em] text-white/50">
+                  <p className="text-xs font-bold tracking-[0.2em] text-accent">
                     {step.numberLabel || String(index + 1).padStart(2, "0")}
                   </p>
                   <CmsText
                     as="h3"
                     value={step.title}
-                    className="text-xl font-semibold"
+                    className="mt-4 font-display text-xl font-semibold"
                   />
                   <CmsText
                     value={step.description}
-                    className="text-base leading-7 text-white/75"
+                    className="mt-3 text-base leading-7 text-white/70"
                   />
                   {image && (
-                    <CmsImage
-                      src={image}
-                      alt={getImageAlt(step.image, step.title || "")}
-                      width={640}
-                      height={400}
-                      className="mt-2 h-auto w-full rounded-lg object-cover"
-                    />
+                    <div className="media-frame mt-5">
+                      <CmsImage
+                        src={image}
+                        alt={getImageAlt(step.image, step.title || "")}
+                        width={640}
+                        height={400}
+                        className="h-36 w-full object-cover"
+                      />
+                    </div>
                   )}
                 </article>
               );
@@ -304,24 +300,22 @@ export default async function UxDueDiligencePage() {
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section className="border-t border-zinc-100 bg-zinc-50">
-        <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-5 px-6 py-20">
+      <section className="section-pad border-t border-[var(--line)] bg-paper-deep/50">
+        <div className="site-shell">
           <CmsText
             as="h2"
             value={bottomCtaHeading}
-            className="max-w-3xl text-3xl font-semibold tracking-tight"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl"
           />
           {bottomCtaDescription && (
             <CmsText
               value={bottomCtaDescription}
-              className="max-w-2xl text-lg leading-8 text-zinc-600"
+              className="mt-5 max-w-2xl text-lg leading-8 text-muted"
             />
           )}
-          <CmsLink
-            link={bottomCta}
-            className="inline-flex items-center justify-center rounded-full bg-zinc-950 px-5 py-3 text-sm font-medium text-white"
-          />
+          <div className="mt-8">
+            <CmsLink link={bottomCta} className="btn-primary" />
+          </div>
         </div>
       </section>
 
